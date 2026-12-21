@@ -38,10 +38,14 @@ function Register() {
             console.log(req.data)
 
 
-            if (req.ok && req.data?._id) {
+            if (req.status == 200 && req.data.data?._id) {
                 setSuccess(true)
                 setPassword('')
+                setEmail('')
+                setPhone('')
+                setName('')
             } else {
+                setSuccess(false)
                 setError('Registration failed. Check your details and try again.')
             }
         }
