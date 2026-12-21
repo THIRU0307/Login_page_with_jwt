@@ -33,7 +33,7 @@ function Register() {
                 email,
                 password
             }
-            const req = await axios.post("http://localhost:4000/page/register", mydetails)
+            const req = await axios.post("https://loginmodel-jwt.onrender.com/page/register", mydetails)
 
             console.log(req.data)
 
