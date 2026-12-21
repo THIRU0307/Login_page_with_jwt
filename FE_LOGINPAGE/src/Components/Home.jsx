@@ -23,7 +23,7 @@ function Home() {
             try {
 
                 const response = await axios.get(
-                    "http://localhost:4000/user/profile",
+                    "https://loginmodel-jwt.onrender.com/user/profile",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`

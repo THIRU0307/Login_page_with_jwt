@@ -31,7 +31,7 @@ function Login() {
                 password
             }
 
-            const req = await axios.post("http://localhost:4000/page/login", login)
+            const req = await axios.post("https://loginmodel-jwt.onrender.com/page/login", login)
 
             console.log(req.data);
 
